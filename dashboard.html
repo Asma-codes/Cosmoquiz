@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CosmoQuiz - Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-page">
+  <div class="sidebar">
+    <div class="sidebar-logo">
+      <img src="images/logo.jpeg" alt="CosmoQuiz Logo">
+      <span>CosmoQuiz</span>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="dashboard.html" class="active"><span class="icon">🏠</span> Home</a></li>
+      <li><a href="learn.html"><span class="icon">▦</span> Learn</a></li>
+      <li><a href="#" id="progressLink"><span class="icon">📶</span> Progress</a></li>
+      <li><a href="#" id="profileLink"><span class="icon">👤</span> Profile</a></li>
+    </ul>
+  </div>
+
+  
+  <div class="main-content">
+
+    <div class="welcome-row">
+      <div class="avatar-circle">👤</div>
+      <div>
+        <h1 id="welcomeName">Hi Guest !!</h1>
+        <p>Ready for your daily win?</p>
+      </div>
+    </div>
+
+    
+    <div class="stats-row">
+      <div class="card">
+        <h3>Level</h3>
+        <span class="card-icon">🛡</span>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 82%;"></div>
+        </div>
+        <p class="xp-label">2450 / 3000 xp</p>
+      </div>
+
+      <div class="card">
+        <h3>Highest score</h3>
+        <div class="trophy-row">
+          <span class="card-icon">🏆</span>
+          <div>
+            <div class="big-number">96%</div>
+            <p class="xp-label">Science Quiz</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Coins</h3>
+        <div class="coin-row">
+          <div class="coin-icon">$</div>
+          <div class="big-number">350</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="second-row">
+      <div>
+        <div class="card">
+          <div class="mission-header">
+            <h3>Daily Mission</h3>
+            <span class="xp-tag">+50 XP</span>
+          </div>
+          <p class="mission-text">🎯 Complete 3 Quizzes</p>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 66%;"></div>
+          </div>
+          <p class="mission-count">2/3</p>
+        </div>
+
+        <div class="card quote-card">
+          <p>⭐ "Small progress every day leads to big result."</p>
+          <span style="font-size:28px;">📈</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Recent Activities</h3>
+        <div class="activity-item">
+          <div class="activity-thumb"></div>
+          <div>
+            <h4>Maths Quiz</h4>
+            <p>Score : 90%</p>
+          </div>
+        </div>
+        <div class="activity-item">
+          <div class="activity-thumb"></div>
+          <div>
+            <h4>Science Quiz</h4>
+            <p>Score : 70%</p>
+          </div>
+        </div>
+        <div class="activity-item">
+          <div class="activity-thumb"></div>
+          <div>
+            <h4>ICT Quiz</h4>
+            <p>Score : 60%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast">Coming soon!</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
