@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CosmoQuiz - Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="login-page">
+  <div class="login-frame">
+
+    
+    <div class="login-topbar">
+      <div class="login-logo">
+        <img src="images/logo.jpeg" alt="CosmoQuiz Logo">
+        <span>CosmoQuiz</span>
+      </div>
+      <div class="login-links">
+        <span>Sign in</span>
+        <span>|</span>
+        <span>Sign Up</span>
+      </div>
+    </div>
+
+    <div class="login-box">
+      <h1>Hello there,</h1>
+      <h1><b>welcome to <span class="highlight">CosmoQuiz</span></b></h1>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">EMAIL</label>
+          <input type="email" id="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">PASSWORD</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Set a strong password" required>
+            <span class="toggle-eye" id="toggleEye">👁</span>
+          </div>
+          <a href="#" class="forgot-link" id="forgotLink">Forgot password?</a>
+        </div>
+
+        <p class="login-error" id="loginError"></p>
+
+        <button type="submit" class="login-btn">LOGIN</button>
+      </form>
+
+      <p class="signup-hint">Don't have an account? <span id="signupHint">Sign Up</span></p>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast">Coming soon!</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
