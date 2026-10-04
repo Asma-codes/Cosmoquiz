@@ -1,6 +1,6 @@
 # CosmoQuiz
 
-CosmoQuiz is a quiz/trivia web app built for ICT 1209 – Web Technologies (Mini Project, Phase 3).
+CosmoQuiz is a quiz/trivia web app built for ICT 1209 – Web Technologies.
 Users register, log in, pick a subject and difficulty, answer quiz questions, and see their score,
 XP, and history saved to a MySQL database.
 
